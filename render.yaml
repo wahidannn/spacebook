@@ -3,7 +3,7 @@
 
 services:
   - type: web
-    name: coworkly-backend
+    name: spacebook-backend
     runtime: docker
     plan: free
     region: singapore
