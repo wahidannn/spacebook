@@ -1,0 +1,16 @@
+com\spacebook\coworking\auth\AuthControllerIntegrationTest.class
+com\spacebook\coworking\space\SpaceControllerIntegrationTest.class
+com\spacebook\coworking\availability\AvailabilityServiceTest.class
+com\spacebook\coworking\payment\PaymentServiceTest.class
+com\spacebook\coworking\seed\AdminSeederTest.class
+com\spacebook\coworking\payment\InvoiceNumberGeneratorTest.class
+com\spacebook\coworking\payment\PaymentControllerIntegrationTest.class
+com\spacebook\coworking\availability\AvailabilityCacheTest.class
+com\spacebook\coworking\space\SpaceServiceTest.class
+com\spacebook\coworking\booking\CustomerBookingHistoryIntegrationTest.class
+com\spacebook\coworking\booking\BookingServiceTest.class
+com\spacebook\coworking\booking\BookingControllerIntegrationTest.class
+com\spacebook\coworking\auth\AuthServiceTest.class
+com\spacebook\coworking\booking\StaffBookingManagementIntegrationTest.class
+com\spacebook\coworking\availability\AvailabilityControllerIntegrationTest.class
+com\spacebook\coworking\config\FrontendReadinessIntegrationTest.class

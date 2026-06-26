@@ -1,0 +1,16 @@
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\auth\AuthControllerIntegrationTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\auth\AuthServiceTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\availability\AvailabilityCacheTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\availability\AvailabilityControllerIntegrationTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\availability\AvailabilityServiceTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\booking\BookingControllerIntegrationTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\booking\BookingServiceTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\booking\CustomerBookingHistoryIntegrationTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\booking\StaffBookingManagementIntegrationTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\config\FrontendReadinessIntegrationTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\payment\InvoiceNumberGeneratorTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\payment\PaymentControllerIntegrationTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\payment\PaymentServiceTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\seed\AdminSeederTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\space\SpaceControllerIntegrationTest.java
+D:\projectidan\spacebook\backend\src\test\java\com\spacebook\coworking\space\SpaceServiceTest.java
